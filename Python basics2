@@ -1,0 +1,2 @@
+Variables = "name"
+print(Variables)
